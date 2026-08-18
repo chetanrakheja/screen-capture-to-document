@@ -1,4 +1,5 @@
 
+
 ![Alt Text](https://github.com/chetanrakheja/screen-capture-to-document/raw/master/saveScreenshotsToDoc.gif)
 
 # Video Tutorial
@@ -31,6 +32,7 @@ pip install docx
 
 ### Step 4:
 save the python script to the location where you want to save the screenshots and document
+When run from that path, the script creates a TestingData folder with a date and time name.
 
 ### Step 5:
 then in cmd go to that path and execute
